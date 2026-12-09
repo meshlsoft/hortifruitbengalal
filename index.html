@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#102a43" />
+  <meta name="description" content="Registro e acompanhamento de vendas." />
+  <title>Venda Fácil</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Venda Fácil início"><span class="brand-mark">V</span><span>Venda Fácil</span></a>
+      <div class="top-actions"><span id="connection" class="connection"><i></i> Conectando</span><button id="installBtn" class="btn btn-quiet hidden">Instalar app</button><button id="logoutBtn" class="btn btn-quiet hidden">Sair</button></div>
+    </header>
+    <main id="main" class="main-content">
+      <section class="loading-card"><div class="spinner"></div><p>Carregando aplicação…</p></section>
+    </main>
+    <footer class="footer">Venda Fácil <span>•</span> Seus dados sincronizados com segurança</footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
